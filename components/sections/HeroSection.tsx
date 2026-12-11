@@ -128,14 +128,12 @@ export const HeroSection = () => {
 
         <div className="mt-1 xs:mt-3 sm:mt-6 shrink-0">
           <div className="h-px w-16 xs:w-20 bg-[#9C7A3F]" />
-          <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">
-            Happy Birthday to you, beautiful girl!
+          <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">Happy Birthday to you, beautiful girl!
 May your life be filled with happiness, love, and success. Stay happy, keep smiling and always be the amazing person you are. ♡
 You deserve all the love and good things in life.
 It's your special day, so make a wish, celebrate big and keep spreading your positive vibes.
 Wishing you endless happiness and all your dreams come true.
-Happy Birthday Paikra Jii!🎂🤩
-          </p>
+Happy Birthday Paikra Jii!🎂🤩</p>
         </div>
       </div>
 
